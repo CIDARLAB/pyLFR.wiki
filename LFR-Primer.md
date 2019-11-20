@@ -45,3 +45,25 @@ module one_to_one(in, out);
 
 ```
 
+### Step 3 - Specify how they interact/connect with each other
+
+Today, during the demo we are only going to support connections and not interactions. That means that you would be able to describe how the fluid networks can scale connect with each other. Some examples of what you can create are shown in the presentation. Here's how we go about doing it.
+
+In order to connect any two fluid-objects, we need to use the `assign` statement. What the `assign` statement does is that it creates a relationship that tells the LFR compiler that the fluid-objects, storage-objects and I/O-objects are connected with each other in the designs. This is the most fundamental way of describing these relationships. Here's an example that builds on the simple I/O example shown earlier.
+
+```
+module one_to_one(in, out);
+
+    finput in;
+    foutput out;
+
+    // The assign operator is making the connection here
+    assign out = in;
+
+endmodule
+
+```
+
+
+
+
